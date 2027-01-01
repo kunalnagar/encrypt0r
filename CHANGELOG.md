@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.12.73](https://github.com/kunalnagar/encrypt0r/compare/v3.12.72...v3.12.73) (2027-01-01)
+
+### Chores
+
+- **deps:** update dependency vite to v8.3.7 [security] ([b7f1f93](https://github.com/kunalnagar/encrypt0r/commit/b7f1f93203b63011115d086e65c3b1e2630dfad5))
+
 ## [3.12.72](https://github.com/kunalnagar/encrypt0r/compare/v3.12.71...v3.12.72) (2026-11-01)
 
 ### Chores
